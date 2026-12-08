@@ -1,19 +1,24 @@
-# Bloomsfield Montessori Basic Schools — refined website
+# Bloomsfield Montessori Basic Schools Website
 
-Responsive multi-page school website with a formal, editorial academic design. It uses typography, layout and a restrained forest-green, ivory and muted-gold palette rather than cartoon illustrations or stock imagery.
+A responsive, multi-page static school website.
 
-## Structure
-- `index.html` — homepage
-- `pages/` — About, Academics, Admissions, Gallery and Contact
-- `assets/css/style.css` — responsive design system
-- `assets/js/main.js` — mobile navigation and demo-form feedback
+## Pages
+- `index.html` — Homepage
+- `pages/about.html` — About the school
+- `pages/academics.html` — Academic information
+- `pages/admissions.html` — Admissions information
+- `pages/gallery.html` — Gallery placeholders for approved school photographs
+- `pages/contact.html` — Contact details and enquiry form preview
+
+## Contact details currently included
+- Phone: +2348135523875
+- Email: chukwumag1999@gmail.com
 
 ## Before publishing
-- Phone: +234 813 552 3875
-- Email: chukwumag1999@gmail.com
-- Confirm the school's physical address.
-- Confirm age groups, class names, curriculum and admissions requirements.
-- Replace the gallery notice with approved school photographs when available.
-- Connect the contact form to a real form handler or backend; it is currently a front-end preview only.
+- Confirm all school-specific claims and programme details.
+- Add approved, genuine school photographs to the relevant sections.
+- Confirm the physical address and any social media links.
+- Connect the enquiry form to an email service or backend; it is currently a front-end preview only.
 
-Open `index.html` in a browser or deploy this folder as a static site.
+## Deployment
+Upload the contents of this folder to your static hosting provider. Keep `index.html` at the project root.
