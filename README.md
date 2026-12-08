@@ -1,53 +1,17 @@
-# Bloomsfield Montessori Basic Schools — Website Source
+# Bloomsfield Montessori Basic Schools — refined website
 
-A refined, responsive, multi-page school website concept built with plain HTML, CSS and JavaScript. It is not deployed and does not require a build system.
+Responsive multi-page school website with a formal, editorial academic design. It uses typography, layout and a restrained forest-green, ivory and muted-gold palette rather than cartoon illustrations or stock imagery.
 
-## Included pages
+## Structure
 - `index.html` — homepage
-- `pages/about.html` — school introduction, vision, mission and values
-- `pages/academics.html` — learning programmes
-- `pages/admissions.html` — admissions information and enquiry form
-- `pages/gallery.html` — gallery layout placeholders
-- `pages/contact.html` — contact details placeholders and enquiry form
+- `pages/` — About, Academics, Admissions, Gallery and Contact
+- `assets/css/style.css` — responsive design system
+- `assets/js/main.js` — mobile navigation and demo-form feedback
 
-## Run locally
-1. Extract the ZIP file.
-2. Open the `Bloomsfield-Montessori-Website` folder in VS Code.
-3. Open `index.html` in a browser, or use the VS Code Live Server extension.
+## Before publishing
+- Confirm the school's official email, phone number and physical address.
+- Confirm age groups, class names, curriculum and admissions requirements.
+- Replace the gallery notice with approved school photographs when available.
+- Connect the contact form to a real form handler or backend; it is currently a front-end preview only.
 
-No npm install or backend is required for this static demo.
-
-## Project structure
-```text
-Bloomsfield-Montessori-Website/
-├── index.html
-├── README.md
-├── assets/
-│   ├── css/style.css
-│   ├── js/main.js
-│   └── images/
-│       ├── crest.svg
-│       ├── learning.svg
-│       └── classroom.svg
-└── pages/
-    ├── about.html
-    ├── academics.html
-    ├── admissions.html
-    ├── gallery.html
-    └── contact.html
-```
-
-## Important customisation notes
-- The reference URL was confirmed, but its live page did not expose readable page content to the inspection browser. This project is therefore a polished Bloomsfield-branded recreation, not a verified pixel-for-pixel copy.
-- Replace the illustrative SVG artwork and gallery placeholders with school-approved photographs.
-- Confirm the school's official address, phone number, email, curriculum, age groups, fees, admissions dates and other factual details before publishing.
-- The forms are front-end demonstrations only. They validate required fields and show a confirmation message, but they do not send or store submissions. Connect a secure backend or approved form service to receive enquiries.
-- Google Fonts are loaded from Google Fonts when internet access is available; system fallback fonts are included.
-
-## Main design choices
-- Refined forest-green, warm-ivory and muted-gold identity
-- Editorial serif headings paired with clean sans-serif body text
-- Responsive navigation and layouts for mobile, tablet and desktop
-- Custom SVG school crest and learning illustrations
-- Subtle hover states, clearer spacing, focus styles and reduced-motion support
-- Consistent visual treatment across all six pages
+Open `index.html` in a browser or deploy this folder as a static site.
