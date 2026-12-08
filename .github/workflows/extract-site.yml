@@ -1,0 +1,41 @@
+
+name: Extract Bloomsfield Website
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "*.zip"
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Extract website files
+        run: |
+          ZIP=$(find . -maxdepth 1 -type f -iname '*.zip' | head -n 1)
+
+          if [ -z "$ZIP" ]; then
+            echo "Website ZIP not found"
+            exit 1
+          fi
+
+          mkdir -p /tmp/bloomsfield
+          unzip -q "$ZIP" -d /tmp/bloomsfield
+
+          SITE=$(find /tmp/bloomsfield -mindepth 1 -maxdepth 1 -type d | head -n 1)
+
+          cp -a "$SITE"/. .
+          rm "$ZIP"
+
+      - name: Save extracted website
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Extract Bloomsfield Montessori website"
