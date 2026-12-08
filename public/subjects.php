@@ -1,0 +1,5 @@
+<?php
+require_once __DIR__ . '/../config/bootstrap.php';$user=require_role(['admin']);require_once __DIR__ . '/../app/layout.php';
+if(is_post()){verify_csrf();$name=trim((string)post('name'));if($name){$s=$pdo->prepare('INSERT INTO subjects(name,subject_code) VALUES(?,?)');$s->execute([$name,post('subject_code')]);flash('success','Subject added.');}redirect('subjects.php');}
+$rows=$pdo->query('SELECT * FROM subjects ORDER BY name')->fetchAll();page_start('Subjects',$user);
+echo '<div class="grid-two"><section class="panel"><h2>Add subject</h2><form method="post" class="stack">'.csrf_field().'<label>Subject name<input name="name" required></label><label>Subject code<input name="subject_code"></label><button class="btn">Add subject</button></form></section><section class="panel"><h2>Subject list</h2><div class="table-wrap"><table><thead><tr><th>Subject</th><th>Code</th></tr></thead><tbody>';foreach($rows as $r)echo '<tr><td>'.e($r['name']).'</td><td>'.e($r['subject_code']).'</td></tr>';if(!$rows)table_empty('No subjects yet.');echo '</tbody></table></div></section></div>';page_end();
